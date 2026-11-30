@@ -21,8 +21,8 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 
 ### Nguyễn Ngọc Sang — 2A202603444
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** Phụ trách xây dựng chặng 1: dựng timeline và hoàn thành Phần A câu 1–7 của ca Mars Climate Orbiter trong [REPORT.md](capstone/SaoBang/REPORT.md), kèm nguồn NASA/JPL và số trang. Phân loại chi phí trực tiếp, làm lại và cơ hội bị lỡ; tách dữ kiện có nguồn khỏi giả định ước tính. Hoàn thành cột bảng doanh thu theo kênh trong [bản đồ vai trò CaseCo](capstone/SaoBang/ban-do-vai-tro.md), chuẩn bị đề xuất cam kết để hai thành viên thống nhất và lập [tệp bàn giao](capstone/SaoBang/BAN_GIAO.md) cho Phương tiếp tục chặng 2.
+- **Điều tôi học được:** Phát hiện dữ liệu bất thường chưa đồng nghĩa với xác định được nguyên nhân hoặc đã có quyết định xử lý. Cần đưa vấn đề vào quy trình chính thức, giao một chức danh có quyền quyết định và theo dõi đến khi khép lại. Tôi cũng phân biệt được người quyết định định nghĩa, chất lượng và việc sử dụng dữ liệu (owner) với người vận hành kỹ thuật (custodian); khi ước chi phí phải ghi nguồn, khoảng và giả định, không coi ngân sách công bố là thiệt hại thực tế đã được xác nhận.
 
 ### Đào Thị Thu Phương — 2A202603457
 
