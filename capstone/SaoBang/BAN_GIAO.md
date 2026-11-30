@@ -22,11 +22,26 @@ Phạm vi bàn giao theo [TEAM.md](../../TEAM.md)
 
 ## Phần Phương thực hiện sau bàn giao
 
-- [ ] Đọc nguồn và rà timeline, Phần A, các tham số chi phí.
-- [ ] Viết đủ ba thẻ kiểm soát trong Phần B, mỗi thẻ đủ bốn tiêu chí; so chi phí với rủi ro và ghi giả định.
-- [ ] Viết đề xuất của nhóm, bảng việc cần làm và tóm tắt lãnh đạo tối đa ba câu sau cùng.
-- [ ] Hoàn thành cột bảng chuyến đi và tự kiểm toàn bộ bản đồ theo handout 06.
+- [x] Đọc nguồn và rà timeline, Phần A, các tham số chi phí.
+- [x] Viết đủ ba thẻ kiểm soát trong Phần B, mỗi thẻ đủ bốn tiêu chí; so chi phí với rủi ro và ghi giả định.
+- [x] Viết đề xuất của nhóm, bảng việc cần làm và tóm tắt lãnh đạo tối đa ba câu sau cùng.
+- [x] Hoàn thành cột bảng chuyến đi và tự kiểm toàn bộ bản đồ theo handout 06.
 - [x] Hai thành viên đã thống nhất bản cam kết, gồm lịch tuần và quyền chốt khi bất đồng; xác nhận ngày 30/11/2026.
-- [ ] Rà rubric và chạy `python -c "import labkit as L; L.check_submission('capstone/SaoBang')"` sau khi điền xong nội dung cả nhóm.
+- [x] Rà rubric và chạy `python -c "import labkit as L; L.check_submission('capstone/SaoBang')"` sau khi điền xong nội dung cả nhóm.
 
-Ba tệp bắt buộc đã tồn tại nhưng bài cả nhóm chưa hoàn thành: dấu chờ điền trong REPORT.md và cột bảng chuyến đi được giữ lại để thể hiện công việc chặng 2. Không xóa dấu chờ điền chỉ để vượt qua bộ kiểm tra. Mục INDIVIDUAL ở TEAM.md giữ nguyên để từng người ghi đóng góp thực tế và điều đã học; không mặc định bản thảo này là lời tự đánh giá của Sang.
+Mục INDIVIDUAL ở TEAM.md: mỗi người tự ghi đóng góp thực tế và điều đã học.
+
+## Kết quả rà chặng 1 (Phương, 30/11/2026)
+
+Đối chiếu lại với bản PDF của [N1] và [N2]:
+
+| Điểm kiểm | Kết quả |
+|---|---|
+| Ngày phóng 11/12/1998 (tr. 6), mất tín hiệu 09:04:52 UTC ngày 23/09 (tr. 13), sai lệch giữa các nghiệm dẫn đường trong xuân–hè 1999 chỉ được báo không chính thức (tr. 13) | Đúng trang |
+| 27/09 hội ý với kỹ sư tàu; 29/09 xác định lbf·s thay N·s, hệ số 4,45 (tr. 14); SM_FORCES và SIS (tr. 16–17) | Đúng trang |
+| Tháng 4/1999 bắt đầu dùng tệp đã sửa định dạng; "Almost immediately (within a week)" thấy bất thường (tr. 18) | Đúng trang |
+| Dựa vào email thay vì quy trình ISA (tr. 22); khuyến nghị quản lý dự án lập chính sách đưa vấn đề lên và theo tới khi khép lại (tr. 23); SIS không được dùng đúng, kiểm thử đầu cuối dường như chưa làm (tr. 25) | Đúng trang |
+| Chi phí MCO 80 triệu phát triển, 5 triệu vận hành, tổng 85 triệu USD | Đúng: [N2] tr. in 6, tr. PDF 8 |
+| Số trang của [N1] | **Đã sửa**: bản PDF có 47 trang, không phải 48. Trang in trùng trang PDF. |
+
+Phát hiện thêm dùng cho Phần B: [N1] tr. 22 ghi tàu tự tính và gửi về Δv của mỗi sự kiện AMD, và việc so sớm số này với dữ liệu theo dõi "có thể đã phát hiện" lỗi đơn vị (căn cứ cho thẻ 2). [N1] tr. 23 khuyến nghị lập chức danh Kỹ sư hệ thống nhiệm vụ (người ký thẻ 1).

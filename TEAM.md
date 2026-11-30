@@ -26,5 +26,5 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 
 ### Đào Thị Thu Phương — 2A202603457
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** Rà lại timeline và Phần A với bản PDF gốc của NASA (sửa số trang của báo cáo từ 48 thành 47). Viết ba thẻ kiểm soát, mỗi thẻ chặn ở một điểm trên chuỗi "lỗi tồn tại → có người thấy → quyết định chính thức", kèm phép so chi phí với rủi ro có giả định. Viết đề xuất của nhóm và tóm tắt lãnh đạo. Hoàn thành cột bảng chuyến đi trong bản đồ vai trò, gồm vai trò theo Luật 91/2025 và điều kiện trước khi cấp dữ liệu cho đối tác bảo hiểm.
+- **Điều tôi học được:** Ở MCO, lỗi đã được nhìn thấy từ tháng 4/1999, nhưng vì chỉ nằm trong email nên không bao giờ trở thành một quyết định. Kiểm soát rẻ nhất là kiểm soát chặn lỗi ngay tại chỗ bàn giao dữ liệu. Còn kiểm soát ở bước quyết định chỉ có tác dụng khi bất thường đã được ghi thành phiếu.
